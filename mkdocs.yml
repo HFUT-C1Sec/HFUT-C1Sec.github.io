@@ -190,6 +190,7 @@ nav:
       - 第 2 周: training/week-02.md
       - 第 3 周: training/week-03.md
       - 第 4 周: training/week-04.md
+      - 第 5 周: training/week-05.md
 
 plugins:
   - search
