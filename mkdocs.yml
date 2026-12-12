@@ -48,21 +48,6 @@ nav:
 
   - 新生专享:  
       - freshman/index.md
-      - 资源篇:
-          - CTF 资源:
-              - CTF 入门课程: resources/ctf/courses.md
-              - CTF 赛事导航: resources/ctf/events.md
-              - 综合题库与训练平台: resources/ctf/platforms.md
-              - 专项训练平台: resources/ctf/specialized.md
-              - 赛事与战队主办: resources/ctf/competitions.md
-              - 国际综合平台: resources/ctf/international.md
-          - 系统课程: resources/pentest/courses.md
-          - 经典靶场（需动手搭建）: resources/pentest/labs.md
-          - 漏洞集成与复现平台: resources/pentest/vuln-env.md
-          - 综合实战与技能学习平台: resources/pentest/platforms.md
-          - 证书: resources/certs.md
-          - 漏洞挖掘平台: resources/bug-bounty.md
-          - 计算机方向学习资源: resources/cs-learning.md
       - 基建篇:
           - 如何更好地使用电脑: infra/computer-basics.md
           - 向数字笔记转型: infra/digital-notes.md
@@ -182,6 +167,22 @@ nav:
           - "Java 安全知识图谱": cheatsheet/graphs/59-java-security-graph.html
           - "安全工具知识图谱": cheatsheet/graphs/60-tools-graph.html
           - "AI & Security 知识图谱": cheatsheet/graphs/61-ai-security-graph.html
+
+  - 安全资源:
+      - CTF 资源:
+          - CTF 入门课程: resources/ctf/courses.md
+          - CTF 赛事导航: resources/ctf/events.md
+          - 综合题库与训练平台: resources/ctf/platforms.md
+          - 专项训练平台: resources/ctf/specialized.md
+          - 赛事与战队主办: resources/ctf/competitions.md
+          - 国际综合平台: resources/ctf/international.md
+      - 系统课程: resources/pentest/courses.md
+      - 经典靶场（需动手搭建）: resources/pentest/labs.md
+      - 漏洞集成与复现平台: resources/pentest/vuln-env.md
+      - 综合实战与技能学习平台: resources/pentest/platforms.md
+      - 证书: resources/certs.md
+      - 漏洞挖掘平台: resources/bug-bounty.md
+      - 计算机方向学习资源: resources/cs-learning.md
 
   # 「培训计划表」固定放在最后一个 tab，新增栏目请插在它前面
   - 培训计划表:
